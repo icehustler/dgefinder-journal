@@ -1,2 +1,2 @@
 # dgefinder-journal
-Find your edge, not someone else's. A beginner-friendly, open-source trading journal for retail traders to manage risk, track trades and spot habits like FOMO, overtrading and revenge trading. No signals, no get-rich-quick promises. In active development.
+Working on a project built purely for retail traders—especially people just starting out. Instead of handing out random strategies or someone else’s signals, it’s designed to help you find your own trading edge by understanding your own patterns, behavior, and decision-making alongside risk management and journaling. Still building it out, happy to share more or get your thoughts!
